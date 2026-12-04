@@ -1,77 +1,87 @@
-![logo](https://github.com/meahadi-hasan/meahadi-hasan/blob/main/Images/GitHub%20Cover%20Image.png)
-
-## 💞 About Me
-
-<div style="display: flex; flex-direction: row; align-items: center; gap: 20px;">
-  <div style="flex: 1;">
-    <p>
-      Assalamu Alaikum! I’m Meahadi Hasan, a passionate Web Developer with a strong foundation in front-end development, responsive design, and user-friendly application development. I specialize in creating visually appealing and functional websites using HTML, CSS, JavaScript.
-    </p>
-    <p>
-      Currently, I’m studying my B.Sc. in Computer Science & Engineering at Pundra University of Science & Technology. I’ve also completed virtual internships at CodSoft and Prodigy InfoTech, where I worked on real-world projects, including responsive web applications, weather apps, and interactive games.
-    </p>
-    <p>
-      I’m certified in Front-End Development by Meta, Web Development by IBM, and .NET Full Stack Development by Board Infinity.
-    </p>
-    <p>
-      I’m always eager to learn and grow in the field of web development, and I’m excited to contribute to innovative projects that make a difference. Let’s connect and explore opportunities to collaborate!
-    </p>
-  </div>
-  <div style="flex: 1; text-align: center;">
-    <img src="Images/coding.gif" alt="Coding Animation" width="350">
-  </div>
-</div>
-
----
-<!-- Visitor Count Badge -->
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=meahadi-hasan&label=Profile%20views&color=0e75b6&style=flat" alt="meahadi-hasan"/> </p>
-
-### 📫 Connect with me:
-<a href="https://github.com/meahadi-hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="meahadi-hasan" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/md-meahadi-hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="md-meahadi-hasan" height="30" width="40" /></a>
-<a href="https://fb.com/me.meahadihasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="me.meahadihasan" height="30" width="40" /></a>
-<a href="https://www.instagram.com/md.meahadihasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="opekkhaofficial10" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/meahadi_hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="meahadi_hasan" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/github-cover.webp" alt="Md. Meahadi Hasan | Technology Enthusiast | Full-Stack Development, Computer Vision and Open Source" width="660">
 </p>
 
-## 💻 Tech Stack
-### 💻 **Programming Languages**
-<div align="left">
-  <table>
-    <tr>
-      <!-- Python -->
-      <td align="center" width="96">
-        <a href="https://www.python.org" target="_blank" rel="noreferrer">
-          <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="40" height="40"/>
-        </a>
-        <br>Python
-      </td>
-      <!-- Java -->
-      <td align="center" width="96">
-        <a href="https://www.java.com" target="_blank" rel="noreferrer">
-          <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="40" height="40"/>
-        </a>
-        <br>Java
-      </td>
-      <!-- C# -->
-      <td align="center" width="96">
-        <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer">
-          <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="C#" width="40" height="40"/>
-        </a>
-        <br>C#
-      </td>
-      <!-- C++ -->
-      <td align="center" width="96">
-        <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
-          <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="40" height="40"/>
-        </a>
-        <br>C++
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <strong><a href="https://meahadihasan.blog/">Blog &amp; Portfolio</a></strong> ·
+  <strong><a href="mailto:meahadi.hasan24@gmail.com">Email</a></strong>
+</p>
 
-### 🛠️ **Tools & Platforms**
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-meahadi-hasan/">LinkedIn</a> ·
+  <a href="https://profiles.wordpress.org/meahadi/">WordPress.org</a> ·
+  <a href="https://www.kaggle.com/meahadihasan">Kaggle</a>
+</p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=meahadi-hasan&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views"></p>
+
+## About Me
+
+<img align="right" src="./Images/coding.gif" alt="Coding animation" width="160">
+
+Assalamu Alaikum! I'm **Md. Meahadi Hasan**, a final-year Computer Science & Engineering student at **Pundra University of Science & Technology**, Bangladesh. I build full-stack web applications and research how computer vision can help identify potato leaf diseases from images collected across different settings.
+
+I also contribute to WordPress through Bengali localization and the WordPress Photo Directory. I'm based in Rajshahi, Bangladesh.
+
+<br clear="right">
+
+## Featured Projects
+
+- **ScamGuard BD** · A bilingual web app that helps people recognize scam warning signs in messages, links, screenshots, emails and QR codes. [Open the app](https://scamguard-bd.vercel.app/)
+- **Smart Bazar BD** · A bilingual market-price tracker with dated sources, price comparisons, shopping lists and budgets. [Open the app](https://smart-bazarbd.vercel.app/)
+- **FamilyNest BD** · A private household workspace for shared plans, chores, shopping and household finances. [Explore the features](https://familynest-bd.vercel.app/features)
+- **AstroByte Health Monitor** · I led Team AstroByte and worked on AI and full-stack development for NASA Space Apps 2026 in Rajshahi. The final local submission used simulated crew readings and historical NASA radiation data to demonstrate explainable alerts. [View the final local submission](https://github.com/meahadi-hasan/Team-AstroByte-Health-Monitor)
+
+<details>
+<summary>More projects</summary>
+
+- **FileNova Studio** · Browser-based workspace for PDF, images and documents with batch workflows. [Open the app](https://filenova-studio.vercel.app/)
+- **FileForge BD** · A browser toolbox for PDFs and images, with Bengali and English OCR and Bijoy-to-Unicode conversion. [Open the app](https://fileforge-bd.vercel.app/)
+- **Umrah Code Share** · An independent bilingual community platform for sharing and finding Nusuk Umrah invite codes. [Open the app](https://nusuk-umrah-codes.vercel.app/)
+- **Team AstroCast** · A NASA Space Apps 2025 team project that uses historical Earth observation data to explore weather conditions for outdoor plans. [View the project](https://github.com/meahadi-hasan/team_astrocast)
+
+</details>
+
+## Research and Machine Learning
+
+- **Hybrid CNN-Based Potato Leaf Disease Classification Using Multi-Source Images and Field-Based Evaluation** · My undergraduate thesis explores early blight, late blight and healthy potato leaves. The accompanying PotatoCare AI demo presents the VGG16 and custom CNN feature-fusion model in a bilingual web interface. [Open PotatoCare AI](https://potato-care-ai.vercel.app/)
+- **Shift-Robust Handwritten Digit Classifier** · A published scikit-learn model and reproducible benchmark on how one-cell shifts affect classification of 8×8 handwritten digit images. [Model and evaluation](https://www.kaggle.com/models/meahadihasan/shift-robust-handwritten-digit-classifier/scikitLearn/augmented-rbf-svc/1) · [Benchmark notebook](https://www.kaggle.com/code/meahadihasan/when-one-pixel-moves-a-handwritten-digit)
+
+## Open Source and Community
+
+I completed the **WordPress Credits Program** in November 2026. My contributions include Bengali localization and photographs for the WordPress Photo Directory. WordCamp Central featured my journey from university training to open-source contribution. [WordPress profile](https://profiles.wordpress.org/meahadi/) · [WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/) · [My Global WordPress Journey](https://github.com/meahadi-hasan/My-Global-WordPress-Journey)
+
+## Tech Stack
+
+### Programming Languages
+
+<table>
+  <tr>
+    <td align="center" width="88"><img src="./assets/icons/python.svg" alt="" width="32" height="32"><br>Python</td>
+    <td align="center" width="88"><img src="./assets/icons/javascript.svg" alt="" width="32" height="32"><br>JavaScript</td>
+    <td align="center" width="88"><img src="./assets/icons/typescript.svg" alt="" width="32" height="32"><br>TypeScript</td>
+    <td align="center" width="88"><img src="./assets/icons/dart.svg" alt="" width="32" height="32"><br>Dart</td>
+  </tr>
+  <tr>
+    <td align="center" width="88"><img src="./assets/icons/java.svg" alt="" width="32" height="32"><br>Java</td>
+    <td align="center" width="88"><img src="./assets/icons/csharp.svg" alt="" width="32" height="32"><br>C#</td>
+    <td align="center" width="88"><img src="./assets/icons/cplusplus.svg" alt="" width="32" height="32"><br>C++</td>
+    <td></td>
+  </tr>
+</table>
+
+### Web Development and Data
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | HTML, CSS, React, Next.js, Tailwind CSS |
+| Backend | Node.js, Express, FastAPI, Flask |
+| Databases | PostgreSQL, Prisma, MySQL, MongoDB |
+| Computer vision and machine learning | OpenCV, TensorFlow, Keras, scikit-learn |
+| Mobile | Flutter, Dart |
+
+### Tools and Platforms
+
 <div align="left">
   <table>
     <tr>
@@ -107,82 +117,9 @@
   </table>
 </div>
 
-### 🌐 **Web Development**
+I also use VS Code, Google Colab, Playwright and Vitest.
 
-#### 🎨 Front-End
-<div align="left">
-  <table>
-    <tr>
-      <!-- HTML -->
-      <td align="center" width="96">
-        <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-icon.svg" alt="HTML5" width="40" height="40"/>
-        </a>
-        <br>HTML5
-      </td>
-      <!-- CSS -->
-      <td align="center" width="96">
-        <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/w3_css/w3_css-icon.svg" alt="CSS3" width="40" height="40"/>
-        </a>
-        <br>CSS3
-      </td>
-      <!-- JavaScript -->
-      <td align="center" width="96">
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg" alt="JavaScript" width="40" height="40"/>
-        </a>
-        <br>JavaScript
-      </td>
-    </tr>
-  </table>
-</div>
-
-#### ⚙️ Back-End
-<div align="left">
-  <table>
-    <tr>
-      <!-- Node.js -->
-      <td align="center" width="96">
-        <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" alt="Node.js" width="40" height="40"/>
-        </a>
-        <br>Node.js
-      </td>
-      <!-- Express.js -->
-      <td align="center" width="96">
-        <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg" alt="Express.js" width="40" height="40"/>
-        </a>
-        <br>Express.js
-      </td>
-    </tr>
-  </table>
-</div>
-
-#### 🗃️ Database
-<div align="left">
-  <table>
-    <tr>
-      <!-- MySQL -->
-      <td align="center" width="96">
-        <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-        </a>
-        <br>MySQL
-      </td>
-      <!-- MongoDB -->
-      <td align="center" width="96">
-        <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg" alt="MongoDB" width="40" height="40"/>
-        </a>
-        <br>MongoDB
-      </td>
-    </tr>
-  </table>
-</div>
-
-## 🚀 Hosting & Deployment
+### Hosting and Deployment
 
 [![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)](https://www.netlify.com/)
 [![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
@@ -190,28 +127,41 @@
 [![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)](https://firebase.google.com/)
 [![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
 
-## 🎨 Design
+I also deploy public projects with GitHub Pages.
+
+### Design
 
 [![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)](https://www.canva.com/)
 [![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
 [![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white)](https://www.adobe.com/products/photoshop.html)
 [![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white)](https://www.adobe.com/products/illustrator.html)
 [![Adobe XD](https://img.shields.io/badge/adobexd-%23FF26BE.svg?style=for-the-badge&logo=adobexd&logoColor=white)](https://www.adobe.com/products/xd.html)
-  
-#
-![](https://github-readme-stats.vercel.app/api?username=meahadi-hasan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=meahadi-hasan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=meahadi-hasan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-##
-![](https://github-profile-trophy.vercel.app/?username=meahadi-hasan&theme=onedark&no-frame=false&no-bg=true&margin-w=4)
+<details>
+<summary>Earlier experience and training</summary>
 
-###
-![](https://github-contributor-stats.vercel.app/api?username=meahadi-hasan&limit=5&theme=merko&combine_all_yearly_contributions=true)
+I completed virtual web development internships with **CodSoft** and **Prodigy InfoTech**. I also completed front-end, web development and .NET training through **Meta**, **IBM** and **Board Infinity**.
 
+[Earlier portfolio](https://meahadi-hasan.netlify.app/)
+
+</details>
+
+## Connect with Me
+
+<p>
+<a href="https://github.com/meahadi-hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/md-meahadi-hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="https://fb.com/me.meahadihasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
+<a href="https://www.instagram.com/md.meahadihasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
+<a href="https://www.hackerrank.com/meahadi_hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" /></a>
+</p>
+
+[Blog and portfolio](https://meahadihasan.blog/) · [X](https://x.com/meahadi_hasan10)
+
+## GitHub Contributions
+
+[View repository contributions and activity on GitHub](https://github.com/meahadi-hasan?tab=overview).
 
 ---
-<!-- Footer -->
-<div align="center">
-  <p>Made with ❤️ by <a href="https://meahadi-hasan.netlify.app">Meahadi Hasan</a></p>
-</div>
+
+<p align="center"><a href="https://meahadihasan.blog/">Md. Meahadi Hasan</a></p>
