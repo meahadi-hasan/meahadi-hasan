@@ -1,167 +1,103 @@
-<p align="center">
-  <img src="./assets/github-cover.webp" alt="Md. Meahadi Hasan | Technology Enthusiast | Full-Stack Development, Computer Vision and Open Source" width="660">
-</p>
+![Md. Meahadi Hasan. Technology Enthusiast. Full-stack development, computer vision, and open source.](./assets/github-cover.webp)
 
 <p align="center">
   <strong><a href="https://meahadihasan.blog/">Blog &amp; Portfolio</a></strong> ·
-  <strong><a href="mailto:meahadi.hasan24@gmail.com">Email</a></strong>
-</p>
-
-<p align="center">
+  <a href="mailto:meahadi.hasan24@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/md-meahadi-hasan/">LinkedIn</a> ·
   <a href="https://profiles.wordpress.org/meahadi/">WordPress.org</a> ·
   <a href="https://www.kaggle.com/meahadihasan">Kaggle</a>
 </p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=meahadi-hasan&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views"></p>
-
 ## About Me
 
-<img align="right" src="./Images/coding.gif" alt="Coding animation" width="160">
+Assalamu Alaikum! I'm **Md. Meahadi Hasan**, a final-year Computer Science & Engineering student at **Pundra University of Science & Technology** in Bangladesh. I work on bilingual web applications, computer vision research, and Bengali localization for WordPress.
 
-Assalamu Alaikum! I'm **Md. Meahadi Hasan**, a final-year Computer Science & Engineering student at **Pundra University of Science & Technology**, Bangladesh. I build full-stack web applications and research how computer vision can help identify potato leaf diseases from images collected across different settings.
+My recent work spans three practical problems: helping people recognize scam warning signs, making Bangladeshi market prices easier to verify, and evaluating how well leaf-disease classifiers work across image sources.
 
-I also contribute to WordPress through Bengali localization and the WordPress Photo Directory. I'm based in Rajshahi, Bangladesh.
+### Contents
 
-<br clear="right">
+[Selected Projects](#selected-projects) · [Research and Machine Learning](#research-and-machine-learning) · [Open Source and Community](#open-source-and-community) · [Tech Stack](#tech-stack) · [GitHub Contributions](#github-contributions)
 
-## Featured Projects
+## Selected Projects
 
-- **ScamGuard BD** · A bilingual web app that helps people recognize scam warning signs in messages, links, screenshots, emails and QR codes. [Open the app](https://scamguard-bd.vercel.app/)
-- **Smart Bazar BD** · A bilingual market-price tracker with dated sources, price comparisons, shopping lists and budgets. [Open the app](https://smart-bazarbd.vercel.app/)
-- **FamilyNest BD** · A private household workspace for shared plans, chores, shopping and household finances. [Explore the features](https://familynest-bd.vercel.app/features)
-- **AstroByte Health Monitor** · I led Team AstroByte and worked on AI and full-stack development for NASA Space Apps 2026 in Rajshahi. The final local submission used simulated crew readings and historical NASA radiation data to demonstrate explainable alerts. [View the final local submission](https://github.com/meahadi-hasan/Team-AstroByte-Health-Monitor)
+### Web applications
+
+| Project | What it does |
+| --- | --- |
+| **[ScamGuard BD](https://scamguard-bd.vercel.app/)** | Helps people identify warning signs in suspicious messages, links, screenshots, emails and QR codes through a Bengali and English interface. |
+| **[Smart Bazar BD](https://smart-bazarbd.vercel.app/)** | Shows Bangladeshi market prices alongside their source and date, with tools for local price comparison and grocery planning. |
+| **[FamilyNest BD](https://familynest-bd.vercel.app/features)** | Gives households a shared workspace for tasks, shopping, plans and finances. The public features page explains how the workspace is organized. |
+
+### NASA Space Apps Challenge
+
+**[AstroByte Health Monitor](https://github.com/meahadi-hasan/Team-AstroByte-Health-Monitor)** · **2026 final local submission**  
+I led Team AstroByte in Rajshahi and worked on AI and full-stack development. The project demonstrates rule-based alerts using simulated crew health readings and displays historical ISS radiation readings from NASA's OSDR RadLab. [Judging video](https://youtu.be/dbgMfhto2KM)
+
+**[Will It Rain On My Parade?](https://github.com/meahadi-hasan/team_astrocast)** · **Team AstroCast, 2025**  
+A weather-planning tool that uses historical NASA Earth observation data to explore the likelihood of conditions that can disrupt an outdoor event. [Live demo](https://teamastrocast.vercel.app/)
 
 <details>
-<summary>More projects</summary>
+<summary>More web projects</summary>
 
-- **FileNova Studio** · Browser-based workspace for PDF, images and documents with batch workflows. [Open the app](https://filenova-studio.vercel.app/)
-- **FileForge BD** · A browser toolbox for PDFs and images, with Bengali and English OCR and Bijoy-to-Unicode conversion. [Open the app](https://fileforge-bd.vercel.app/)
-- **Umrah Code Share** · An independent bilingual community platform for sharing and finding Nusuk Umrah invite codes. [Open the app](https://nusuk-umrah-codes.vercel.app/)
-- **Team AstroCast** · A NASA Space Apps 2025 team project that uses historical Earth observation data to explore weather conditions for outdoor plans. [View the project](https://github.com/meahadi-hasan/team_astrocast)
+- **[FileNova Studio](https://filenova-studio.vercel.app/)** · Browser workspace for PDF, image and document workflows, including batch processing.
+- **[FileForge BD](https://fileforge-bd.vercel.app/)** · Browser tools for PDFs, images, Bengali and English OCR, and Bijoy-to-Unicode conversion.
+- **[Umrah Code Share](https://nusuk-umrah-codes.vercel.app/)** · An independent bilingual community tool for sharing and finding Nusuk Umrah invite codes.
 
 </details>
 
 ## Research and Machine Learning
 
-- **Hybrid CNN-Based Potato Leaf Disease Classification Using Multi-Source Images and Field-Based Evaluation** · My undergraduate thesis explores early blight, late blight and healthy potato leaves. The accompanying PotatoCare AI demo presents the VGG16 and custom CNN feature-fusion model in a bilingual web interface. [Open PotatoCare AI](https://potato-care-ai.vercel.app/)
-- **Shift-Robust Handwritten Digit Classifier** · A published scikit-learn model and reproducible benchmark on how one-cell shifts affect classification of 8×8 handwritten digit images. [Model and evaluation](https://www.kaggle.com/models/meahadihasan/shift-robust-handwritten-digit-classifier/scikitLearn/augmented-rbf-svc/1) · [Benchmark notebook](https://www.kaggle.com/code/meahadihasan/when-one-pixel-moves-a-handwritten-digit)
+**Hybrid CNN-Based Potato Leaf Disease Classification Using Multi-Source Images and Field-Based Evaluation**  
+My undergraduate research studies how image source and field conditions affect classification of early blight, late blight, and healthy potato leaves. [PotatoCare AI](https://potato-care-ai.vercel.app/) is the bilingual demo of the VGG16 and custom CNN feature-fusion model.
+
+**[Shift-Robust Handwritten Digit Classifier](https://www.kaggle.com/models/meahadihasan/shift-robust-handwritten-digit-classifier/scikitLearn/augmented-rbf-svc/1)**  
+A published scikit-learn model and reproducible evaluation of how one-cell shifts affect recognition of 8×8 handwritten digits. [Benchmark notebook](https://www.kaggle.com/code/meahadihasan/when-one-pixel-moves-a-handwritten-digit)
 
 ## Open Source and Community
 
-I completed the **WordPress Credits Program** in November 2026. My contributions include Bengali localization and photographs for the WordPress Photo Directory. WordCamp Central featured my journey from university training to open-source contribution. [WordPress profile](https://profiles.wordpress.org/meahadi/) · [WordCamp Central feature](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/) · [My Global WordPress Journey](https://github.com/meahadi-hasan/My-Global-WordPress-Journey)
+I completed the **WordPress Credits Program** in November 2026. I contributed to Bengali localization and the WordPress Photo Directory. WordCamp Central covered the work in [From the Classroom to the Global WordPress Community](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/).
+
+[WordPress contributor profile](https://profiles.wordpress.org/meahadi/) · [My Global WordPress Journey](https://github.com/meahadi-hasan/My-Global-WordPress-Journey)
 
 ## Tech Stack
 
-### Programming Languages
+<p>
+  <img src="./assets/icons/python.svg" alt="Python" width="32" height="32">
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" width="32" height="32">
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" width="32" height="32">
+  <img src="./assets/icons/java.svg" alt="Java" width="32" height="32">
+  <img src="./assets/icons/csharp.svg" alt="C#" width="32" height="32">
+  <img src="./assets/icons/cplusplus.svg" alt="C++" width="32" height="32">
+  <img src="./assets/icons/dart.svg" alt="Dart" width="32" height="32">
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="88"><img src="./assets/icons/python.svg" alt="" width="32" height="32"><br>Python</td>
-    <td align="center" width="88"><img src="./assets/icons/javascript.svg" alt="" width="32" height="32"><br>JavaScript</td>
-    <td align="center" width="88"><img src="./assets/icons/typescript.svg" alt="" width="32" height="32"><br>TypeScript</td>
-    <td align="center" width="88"><img src="./assets/icons/dart.svg" alt="" width="32" height="32"><br>Dart</td>
-  </tr>
-  <tr>
-    <td align="center" width="88"><img src="./assets/icons/java.svg" alt="" width="32" height="32"><br>Java</td>
-    <td align="center" width="88"><img src="./assets/icons/csharp.svg" alt="" width="32" height="32"><br>C#</td>
-    <td align="center" width="88"><img src="./assets/icons/cplusplus.svg" alt="" width="32" height="32"><br>C++</td>
-    <td></td>
-  </tr>
-</table>
-
-### Web Development and Data
-
-| Area | Technologies |
+| Area | Tools I use |
 | --- | --- |
-| Frontend | HTML, CSS, React, Next.js, Tailwind CSS |
-| Backend | Node.js, Express, FastAPI, Flask |
-| Databases | PostgreSQL, Prisma, MySQL, MongoDB |
-| Computer vision and machine learning | OpenCV, TensorFlow, Keras, scikit-learn |
-| Mobile | Flutter, Dart |
-
-### Tools and Platforms
-
-<div align="left">
-  <table>
-    <tr>
-      <!-- Git -->
-      <td align="center" width="96">
-        <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-        </a>
-        <br>Git
-      </td>
-      <!-- GitHub -->
-      <td align="center" width="96">
-        <a href="https://github.com/" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/github/github-icon.svg" alt="GitHub" width="40" height="40"/>
-        </a>
-        <br>GitHub
-      </td>
-      <!-- Linux -->
-      <td align="center" width="96">
-        <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-        </a>
-        <br>Linux
-      </td>
-      <!-- Android Studio -->
-      <td align="center" width="96">
-        <a href="https://developer.android.com/studio" target="_blank" rel="noreferrer">
-          <img src="https://www.vectorlogo.zone/logos/android/android-icon.svg" alt="Android Studio" width="40" height="40"/>
-        </a>
-        <br>Android Studio
-      </td>
-    </tr>
-  </table>
-</div>
-
-I also use VS Code, Google Colab, Playwright and Vitest.
-
-### Hosting and Deployment
-
-[![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)](https://www.netlify.com/)
-[![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
-[![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)](https://www.heroku.com/)
-[![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)](https://firebase.google.com/)
-[![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
-
-I also deploy public projects with GitHub Pages.
-
-### Design
-
-[![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)](https://www.canva.com/)
-[![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
-[![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white)](https://www.adobe.com/products/photoshop.html)
-[![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white)](https://www.adobe.com/products/illustrator.html)
-[![Adobe XD](https://img.shields.io/badge/adobexd-%23FF26BE.svg?style=for-the-badge&logo=adobexd&logoColor=white)](https://www.adobe.com/products/xd.html)
+| Web applications | TypeScript, JavaScript, React, Next.js, Tailwind CSS |
+| APIs and data | Node.js, Express, FastAPI, Flask, PostgreSQL, Prisma, MySQL, MongoDB |
+| Computer vision and ML | Python, OpenCV, TensorFlow, Keras, scikit-learn |
+| Mobile and testing | Flutter, Dart, Playwright, Vitest |
+| Workflow and design | Git, GitHub, Linux, Google Colab, VS Code, Vercel, Netlify, Figma, Canva |
 
 <details>
-<summary>Earlier experience and training</summary>
+<summary>Earlier training and tools</summary>
 
-I completed virtual web development internships with **CodSoft** and **Prodigy InfoTech**. I also completed front-end, web development and .NET training through **Meta**, **IBM** and **Board Infinity**.
+I completed virtual web development internships with **CodSoft** and **Prodigy InfoTech**, and front-end, web development and .NET training through **Meta**, **IBM** and **Board Infinity**.
 
-[Earlier portfolio](https://meahadi-hasan.netlify.app/)
+Earlier work also included Java, C#, C++, Android Studio, Firebase, Heroku, AWS fundamentals, GitHub Pages, Photoshop, Illustrator and Adobe XD. [Earlier portfolio](https://meahadi-hasan.netlify.app/)
 
 </details>
 
-## Connect with Me
-
-<p>
-<a href="https://github.com/meahadi-hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/md-meahadi-hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://fb.com/me.meahadihasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
-<a href="https://www.instagram.com/md.meahadihasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/meahadi_hasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" /></a>
-</p>
-
-[Blog and portfolio](https://meahadihasan.blog/) · [X](https://x.com/meahadi_hasan10)
-
 ## GitHub Contributions
 
-[View repository contributions and activity on GitHub](https://github.com/meahadi-hasan?tab=overview).
+[![GitHub contribution streak card showing total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=meahadi-hasan&theme=dark&background=0D1826&border=334155&ring=65ABCC&fire=86C5DE&currStreakLabel=8CC7DE&card_width=520)](https://github.com/meahadi-hasan#js-contribution-activity)
+
+[View the contribution graph and activity on GitHub](https://github.com/meahadi-hasan#js-contribution-activity)
+
+### Connect
+
+[Facebook](https://www.facebook.com/me.meahadihasan) · [Instagram](https://www.instagram.com/md.meahadihasan/) · [X](https://x.com/meahadi_hasan10) · [HackerRank](https://www.hackerrank.com/meahadi_hasan)
 
 ---
 
-<p align="center"><a href="https://meahadihasan.blog/">Md. Meahadi Hasan</a></p>
+<p align="center">Made with ❤️ by <a href="https://meahadihasan.blog/">Meahadi Hasan</a></p>
