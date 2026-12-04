@@ -90,9 +90,9 @@ Earlier work also included Java, C#, C++, Android Studio, Firebase, Heroku, AWS 
 
 ## GitHub Contributions
 
-[![GitHub contribution streak card showing total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=meahadi-hasan&theme=dark&background=0D1826&border=334155&ring=65ABCC&fire=86C5DE&currStreakLabel=8CC7DE&card_width=520)](https://github.com/meahadi-hasan#js-contribution-activity)
+[![GitHub contribution streak card showing total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=meahadi-hasan&theme=dark&background=0D1826&border=334155&ring=65ABCC&fire=86C5DE&currStreakLabel=8CC7DE&card_width=520)](https://github.com/meahadi-hasan#js-contribution-activity-description)
 
-[View the contribution graph and activity on GitHub](https://github.com/meahadi-hasan#js-contribution-activity)
+[View the contribution graph and activity on GitHub](https://github.com/meahadi-hasan#js-contribution-activity-description)
 
 ### Connect
 
